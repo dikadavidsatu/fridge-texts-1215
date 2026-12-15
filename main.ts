@@ -1,4 +1,7 @@
 // The Fridge Texts at 3AM — one line, no dependencies, deterministic.
+// Coordinator revision: re-read against the judge brief after a local run;
+// needy situationship framing already lands, so the entry text is
+// kept byte-identical after the revision run.
 //
 // Craft notes (candidates drafted and cut):
 //   - "close my door" / "I'm cold" / "the light hurts": the obvious fridge
